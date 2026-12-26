@@ -1,0 +1,13 @@
+vivado_proj/
+*.log
+*.jou
+*.str
+.Xil/
+*.bit
+*.bin
+*.dcp
+*.rpt
+*.wdb
+*.pb
+__pycache__/
+*.tmp
